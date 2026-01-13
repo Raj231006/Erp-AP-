@@ -1,0 +1,89 @@
+==============================================
+UNIVERSITY ERP SYSTEM-HOW TO RUN (WORKING APP)
+==============================================
+
+-----------------
+1. REQUIREMENTS
+-----------------
+1. Install Java 17 or later.
+2. Install MySQL Server.
+3. Import both databases:
+      • auth_db.sql
+      • erp_db.sql
+4. Build and run the project using any Java IDE
+   (e.g., IDE, build tool, or "javac + java" commands)
+   * IntelliJ IDEA (recommended)
+   * Maven (optional – IntelliJ handles it automatically)
+
+---------------------------------------------
+2. HOW TO RUN THE ERP APPLICATION (INTELLIJ)
+---------------------------------------------
+Step 1 – Open project in IntelliJ.
+Step 2 – Create Run Configuration:
+
+    * Go to Run → Edit Configurations → + → Application
+    * Set:
+
+        - Name: RUN ERP
+        - Main class: edu.univ.erp.Main
+        - JDK: Java 21
+        - Use classpath of module: university-erp
+        - VM Options:
+            --enable-native-access=ALL-UNNAMED
+
+Step 3 – Press Run.
+The login window will appear with the left-side image and login form on the right.
+
+---------------------
+3. LOGIN CREDENTIALS
+---------------------
+ADMIN ACCOUNT
+  Username: admin1
+  Password: admin123
+
+INSTRUCTOR ACCOUNT
+  Username: inst1
+  Password: instructor123
+
+STUDENT ACCOUNTS
+  Username: stu1
+  Password: student123
+
+  Username: stu2
+  Password: student123
+
+
+-----------------
+4. ROLE FEATURES
+-----------------
+• Admin:
+    - Add courses
+    - Add sections
+    - Assign instructors
+    - Toggle maintenance mode
+    - Add new user(student/instructor)
+
+• Instructor:
+    - View My Section
+    - Record Attendance
+    - Enter Grades
+    - Compute Final Grades
+    - View Class Statistics
+    - Export Grades to CSV
+
+• Student:
+    - Register for a course
+    - Drop a course
+    - View timetable
+    - View grades
+    - View attendance
+    - View course catalog
+    - Download Transcript
+
+
+---------
+5. NOTES
+---------
+• System follows role-based access control.
+• When maintenance mode is ON, students cannot register or drop courses.
+• Final grades are calculated from weighted components.
